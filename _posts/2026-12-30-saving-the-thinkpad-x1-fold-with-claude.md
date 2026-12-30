@@ -1,16 +1,16 @@
 ---
 layout: post
-title: "Saving a ThinkPad X1 Fold with Claude"
+title: "Saving the ThinkPad X1 Fold with Claude"
 date: 2026-12-30
 ---
 
 The ThinkPad X1 Fold is a folding-screen laptop that Lenovo released in 2020. Folded up, it's approximately the size of a hardcover book, though significantly heavier at about 1kg. Opening up the clamshell gives you the impression that it's a 9.6" laptop, but it has a party trick -- the keyboard undocks from the lower half of the device and you can unfold the screen flat, turning it into a 13.3" tablet with Bluetooth keyboard. The tablet screen integrates a stand as well, allowing you to prop up the screen on a desk to give you somewhat of a desktop experience.
 
-![]({{ "/assets/posts/saving-a-thinkpad-x1-fold-with-claude/img-6978.jpeg" | relative_url }})
+![]({{ "/assets/posts/saving-the-thinkpad-x1-fold-with-claude/img-6978.jpeg" | relative_url }})
 
 Reviews of the device at the time [praised the hardware and vision](https://youtu.be/xRqWYqGQgsc?t=734), but [bemoaned the software experience](https://youtu.be/Ew06gLKou8s?t=284). The X1 Fold was designed around the dual-screen capabilities of [Windows 10X](https://en.wikipedia.org/wiki/Windows_10X), but when that got delayed (and eventually [cancelled](https://en.wikipedia.org/wiki/Windows_10X#Cancellation)), Lenovo decided to push forward with the release of the device anyway, improvising Windows 10 support. Unfortunately, as is typically the case with third-party, last-minute rush jobs, the utilities and tools they wrote were... not great.
 
-![]({{ "/assets/posts/saving-a-thinkpad-x1-fold-with-claude/img-6980.jpeg" | relative_url }})
+![]({{ "/assets/posts/saving-the-thinkpad-x1-fold-with-claude/img-6980.jpeg" | relative_url }})
 
 The software story didn't get better over time either; Intel discontinued the CPU powering the device about a year after launching it, and the device never sold in large enough numbers for there to be significant open-source support. Windows 11 saw slightly better support than Windows 10, but the X1 Fold, with its unique capabilities, was still never a first-class citizen in that ecosystem.
 
