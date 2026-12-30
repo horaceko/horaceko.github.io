@@ -12,7 +12,7 @@ Reviews of the device at the time [praised the hardware and vision](https://yout
 
 ![]({{ "/assets/posts/saving-a-thinkpad-x1-fold-with-claude/img-6980.jpeg" | relative_url }})
 
-The software story didn't get better over time either; the Intel CPU powering the device was only produced for a year before Intel dropped it completely, and the device never sold in large enough numbers for there to be significant open-source support. Windows 11 saw slightly better support than Windows 10, but the X1 Fold, with its unique capabilities, was still never a first-class citizen in that ecosystem.
+The software story didn't get better over time either; Intel discontinued the CPU powering the device about a year after launching it, and the device never sold in large enough numbers for there to be significant open-source support. Windows 11 saw slightly better support than Windows 10, but the X1 Fold, with its unique capabilities, was still never a first-class citizen in that ecosystem.
 
 In the present day, it's somewhat of an expensive curiosity, but because of the lack of software support, resigned to just that.
 
@@ -33,9 +33,9 @@ The development work started with me making a list of broken things that I wante
 
 For each issue, I would start by prompting Claude, and Claude would come up with a hypothesis, and then set off and write a bunch of debug scripts and run them, or ask me to run them if the script required elevated privileges. After I ran them, Claude would inspect the log output and then decide on a course of action. This would take various forms -- further debugging, patching drivers, writing services, etc. I guess you could call it vibe-coding, since Claude was writing code well beyond my ability to review or understand it, but I stayed in the loop for high-level architectural decisions, and I intervened when I felt that the sprawl was getting out of hand and needed refactoring. After a number of iterations, we ended up with something I was very happy with.
 
-Something in meat-space that Claude couldn't solve: the device I received had a bad battery, so I ordered a new-old stock battery and spent a few hours one night disassembling the device and swapping the old battery out. ThinkPads are known for their repairability, but getting at the internals of the X1 Fold required removing a lot of single-use adhesive, though thankfully it was all stretch-remove. Lenovo sells a [replacement adhesive kit](https://lenovopartsstore.com/products/5m21b35871?srsltid=AYCX9vLlN8ea6zn61vkHSZ_J3bmJxYN-JZ3_DoomQGHCaT2iAnYP0ye2) for US$70 (ouch), which I reluctantly but dutifully paid for.
+Something in meat-space that Claude couldn't solve: the device I received had a bad battery, so I ordered a new-old stock battery and spent a few hours one night disassembling the device and swapping the old battery out. ThinkPads are known for their repairability, but getting at the internals of the X1 Fold required removing a lot of single-use adhesive, though thankfully it was all stretch-remove. Lenovo sells a [replacement adhesive kit](https://lenovopartsstore.com/products/5m21b35871) for US$70 (ouch), which I reluctantly but dutifully paid for.
 ## The Result
-I now have a fully-functional Gen 1 X1 Fold.
+I now have a Gen 1 X1 Fold that really works.
 
 The X1 Fold has quickly become my go-to travel laptop. It's so versatile! Small enough for quick tasks on the go, but big when I need it. It's also _so_ cool to transition the Fold between its two form factors; it really feels like sci-fi technology.
 
@@ -45,7 +45,7 @@ There are things I wish it did better. The super-compact keyboard means that I h
 
 But these are all small things -- compromises made to allow for something more important -- so I think that's OK. Well, maybe other than the missing TrackPoint.
 ## The Bigger Picture
-Omarchy, my choice of Linux distro for this project, pitches itself as a "[malleable OS](https://x.com/dhh/status/2088520032858861606)", meaning that most system management, administration, and customization tasks can/should be done by LLM prompting. Prior to the X1 Fold, I had been using Omarchy on fairly current and well-supported systems like the Framework Desktop and late-model ThinkPads, where basically everything worked out of the box, so my experience with the "malleable OS" was limited to having LLMs write useful small apps and make OS tweaks. In other words, pretty straightforward stuff; certainly within the realm of my software programming experience and ability, given a solid block of time.
+Omarchy, my choice of Linux distro for this project, pitches itself as a "[malleable OS](https://omarchy.org)", meaning that most system management, administration, and customization tasks can/should be done by LLM prompting. Prior to the X1 Fold, I had been using Omarchy on fairly current and well-supported systems like the Framework Desktop and late-model ThinkPads, where basically everything worked out of the box, so my experience with the "malleable OS" was limited to having LLMs write useful small apps and make OS tweaks. In other words, pretty straightforward stuff; certainly within the realm of my software programming experience and ability, given a solid block of time.
 
 I thought about what it would take to tackle this project, pre-LLM. There are very few people in this world who possess the required breadth and depth of systems knowledge and implementation ability; I certainly do not, nor do I know anyone, despite being fairly well-rooted in the software space. And even if I knew any, there's no way I could convince them to work on this tiny (bespoke, one-off) pet project for this obscure device. And _even if I could_, I'm pretty sure there's no way they'd do it for $100 -- the cost of a month of a Claude Max subscription. That sort of democratization of software knowledge and ability by LLMs is eye-opening.
 
