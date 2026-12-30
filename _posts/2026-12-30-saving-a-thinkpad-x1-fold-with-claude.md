@@ -8,7 +8,7 @@ The ThinkPad X1 Fold is a folding-screen laptop that Lenovo released in 2020. Fo
 
 ![]({{ "/assets/posts/saving-a-thinkpad-x1-fold-with-claude/img-6978.jpeg" | relative_url }})
 
-Reviews of the device at the time praised the hardware and vision, but bemoaned the software experience. The X1 Fold was designed around the dual-screen capabilities of Windows 10X, but when that got delayed (and eventually cancelled), Lenovo decided to push forward with the release of the device anyway, improvising Windows 10 support. Unfortunately, as is typically the case with third-party, last-minute rush jobs, the utilities and tools they wrote were... not great.
+Reviews of the device at the time [praised the hardware and vision](https://youtu.be/xRqWYqGQgsc?t=734), but [bemoaned the software experience](https://youtu.be/Ew06gLKou8s?t=284). The X1 Fold was designed around the dual-screen capabilities of [Windows 10X](https://en.wikipedia.org/wiki/Windows_10X), but when that got delayed (and eventually [cancelled](https://en.wikipedia.org/wiki/Windows_10X#Cancellation)), Lenovo decided to push forward with the release of the device anyway, improvising Windows 10 support. Unfortunately, as is typically the case with third-party, last-minute rush jobs, the utilities and tools they wrote were... not great.
 
 ![]({{ "/assets/posts/saving-a-thinkpad-x1-fold-with-claude/img-6980.jpeg" | relative_url }})
 
